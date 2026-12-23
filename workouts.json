@@ -3,7 +3,8 @@
     {
       "date" : "2026-12-20T18:30:00Z",
       "workouts" : [
-        "triceps"
+        "triceps",
+        "chest"
       ]
     },
     {
@@ -35,5 +36,5 @@
     }
   ],
   "schemaVersion" : 1,
-  "updatedAt" : "2026-12-23T19:35:13Z"
+  "updatedAt" : "2026-12-23T19:35:21Z"
 }
