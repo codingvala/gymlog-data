@@ -1,6 +1,12 @@
 {
   "records" : [
     {
+      "date" : "2026-12-20T18:30:00Z",
+      "workouts" : [
+        "triceps"
+      ]
+    },
+    {
       "date" : "2026-12-21T18:30:00Z",
       "workouts" : [
         "shoulders"
@@ -29,5 +35,5 @@
     }
   ],
   "schemaVersion" : 1,
-  "updatedAt" : "2026-12-23T19:30:04Z"
+  "updatedAt" : "2026-12-23T19:35:13Z"
 }
