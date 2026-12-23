@@ -20,8 +20,14 @@
         "chest",
         "triceps"
       ]
+    },
+    {
+      "date" : "2026-12-24T18:30:00Z",
+      "workouts" : [
+        "chest"
+      ]
     }
   ],
   "schemaVersion" : 1,
-  "updatedAt" : "2026-12-23T19:22:24Z"
+  "updatedAt" : "2026-12-23T19:27:34Z"
 }
