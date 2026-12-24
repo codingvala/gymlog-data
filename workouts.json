@@ -1,7 +1,13 @@
 {
   "records" : [
-
+    {
+      "date" : "2026-12-23T18:30:00Z",
+      "day" : "2026-12-24",
+      "workouts" : [
+        "chest"
+      ]
+    }
   ],
   "schemaVersion" : 2,
-  "updatedAt" : "2026-12-24T04:37:40Z"
+  "updatedAt" : "2026-12-24T06:59:08Z"
 }
